@@ -6,6 +6,6 @@ Here are some useful links to what you may be looking for:
 
 ### [Windows / Mac / Linux (x64) Setup](https://github.com/kozabrada123/Aternos-On-Discord-Update/wiki/Windows---Mac---Linux-(x64)-Setup)
 
-### RPI / Arm setup
+### [RPI / Arm setup](https://github.com/kozabrada123/Aternos-On-Discord-Update/wiki/RPI---Arm-setup)
 
 ### Troubleshooting
