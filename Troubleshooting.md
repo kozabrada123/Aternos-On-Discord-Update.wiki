@@ -1,6 +1,3 @@
-# Troubleshooting
-
-<br>
 
 ## Common Selenium and webdriver issues:
 
