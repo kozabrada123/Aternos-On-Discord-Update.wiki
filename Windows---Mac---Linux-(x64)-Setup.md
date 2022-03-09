@@ -11,4 +11,4 @@
 
 
 ## Troubleshooting:
-Visit the troubleshooting wiki page for common issues and fixes
+Visit the [troubleshooting wiki](https://github.com/kozabrada123/Aternos-On-Discord-Update/wiki/Troubleshooting) page for common issues and fixes
