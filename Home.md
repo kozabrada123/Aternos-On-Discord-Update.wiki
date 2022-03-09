@@ -8,4 +8,4 @@ Here are some useful links to what you may be looking for:
 
 ### [Raspberry Pi / Arm setup](https://github.com/kozabrada123/Aternos-On-Discord-Update/wiki/RPI---Arm-setup)
 
-### Troubleshooting
+### [Troubleshooting](https://github.com/kozabrada123/Aternos-On-Discord-Update/wiki/Troubleshooting)
